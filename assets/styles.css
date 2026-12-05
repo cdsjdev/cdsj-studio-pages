@@ -15,3 +15,6 @@
 
 /* Selected modern minimalist landscape; preserve its pale warm-to-cool transition. */
 :root{--paper:#f4f6f1;--white:#fbfcf7;--line:#dbe4dc}body{background:linear-gradient(#f4f6f180,#f4f6f1b3),url("./era-landscape-red.png") center/cover no-repeat fixed,#f4f6f1}.hero{background:#f4f6f1}.hero-shade{background:linear-gradient(90deg,#f7f8f32b,#f7f8f310 50%,transparent)}.site-header{background:#fbfcf7f2}.reading-page[data-theme=dark]{background:#152426}
+
+/* Landscape only in the home hero; plain paper elsewhere. No hero rule line. */
+body{background:#f4f6f1}.hero-foot:before{display:none}
