@@ -52,4 +52,4 @@
   }).catch(()=>{});}
 })();
 
-;(()=>{const own=document.currentScript;if(!own)return;const script=document.createElement('script');script.src=new URL('music.js?v=1',own.src).href;document.head.append(script);})();
+;(()=>{const own=document.currentScript;if(!own)return;const script=document.createElement('script');script.src=new URL('music.js?v=2',own.src).href;document.head.append(script);})();
