@@ -12,7 +12,7 @@
   const text=new TextDecoder('utf-8',{fatal:true}).decode(result);
   try{sessionStorage.setItem(storageKey,JSON.stringify({salt:config.salt,key:encode(raw)}));}catch{}
   // Exact authenticated HTML from the private build; scripts run as the normal reader document.
-  document.open();document.write(text.replaceAll('chapter-001-flood.png','chapter-001-minimal.png').replaceAll('assets/styles.css"','assets/styles.css?v=red1"').replaceAll('assets/app.js"','assets/app.js?v=music1"'));document.close();
+  document.open();document.write(text.replaceAll('chapter-001-flood.png','chapter-001-minimal.png').replaceAll('assets/styles.css"','assets/styles.css?v=waist1"').replaceAll('assets/app.js"','assets/app.js?v=music1"'));document.close();
  }
  form.addEventListener('submit',async event=>{
   event.preventDefault();if(busy)return;busy=true;button.disabled=true;message.textContent='正在解密，请稍候…';
