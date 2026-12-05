@@ -2,3 +2,8 @@
 
 /* Ink landscape scroll */
 body{background:#f4f0e4 url('./river-world.svg?v=ink1') center/cover fixed;color:#293f36}.gate{width:min(100%,480px);background:#faf7ece8;border:1px solid #87938266;border-radius:3px;box-shadow:0 20px 90px #263f3218;backdrop-filter:blur(2px);position:relative}.gate:before{content:"";position:absolute;inset:9px;border:1px solid #a79b7a36;pointer-events:none}.gate-brand{color:#786748}.gate-kicker{color:#576c5c}h1{color:#293f36;font-size:30px;letter-spacing:.03em}.gate-intro{color:#647365}label{color:#3d5446}input{background:#fffdf5cc;border-color:#89967d77}button{background:#344f42;color:#faf4df}#login-message{color:#915544}.gate-note{color:#748172}input:focus-visible,button:focus-visible,a:focus-visible{outline-color:#95815a}@media(max-width:480px){h1{font-size:25px}.gate{padding:32px 24px}}
+
+/* Shared PlayPals Chinese ink painting and paper veil. */
+body{background:linear-gradient(180deg,#f3eccfcc,#f3ecdfE6 55%,#f3ecdfd1),url('./grand-landscape.png') center/cover no-repeat fixed,#f3ecdf}.gate{background:#fbf7efeb;border-color:#c2b49980;box-shadow:0 12px 50px #433b2920}.gate-brand{color:#24544a}.gate-kicker{color:#4a4e52}h1{color:#1d2124}button{background:#24544a}
+
+body{background:linear-gradient(180deg,#f3ecdf40,#f3ecdf59),url("./grand-landscape.png") center/cover no-repeat fixed,#f3ecdf}

@@ -12,7 +12,7 @@
   const text=new TextDecoder('utf-8',{fatal:true}).decode(result);
   try{sessionStorage.setItem(storageKey,JSON.stringify({salt:config.salt,key:encode(raw)}));}catch{}
   // Exact authenticated HTML from the private build; scripts run as the normal reader document.
-  document.open();document.write(text);document.close();
+  document.open();document.write(text.replaceAll('assets/styles.css"','assets/styles.css?v=grand2"').replaceAll('assets/app.js"','assets/app.js?v=music1"'));document.close();
  }
  form.addEventListener('submit',async event=>{
   event.preventDefault();if(busy)return;busy=true;button.disabled=true;message.textContent='正在解密，请稍候…';
@@ -26,3 +26,5 @@
  });
  try{const cached=JSON.parse(sessionStorage.getItem(storageKey));if(cached?.salt===config.salt){busy=true;button.disabled=true;message.textContent='正在恢复阅读…';open(decode(cached.key)).catch(()=>{sessionStorage.removeItem(storageKey);busy=false;button.disabled=false;message.textContent='请重新登录。';});}}catch{}
 })();
+
+;(()=>{const own=document.currentScript;if(!own)return;const script=document.createElement('script');script.src=new URL('music.js?v=1',own.src).href;document.head.append(script);})();
