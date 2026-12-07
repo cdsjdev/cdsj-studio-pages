@@ -25,3 +25,6 @@ body{background:#f4f6f1}.hero-foot:before{display:none}
 
 /* Ink studio and individual story identities. */
 .brand-mark{width:56px;height:48px;border-radius:0}.brand-mark img{object-fit:contain}.story-title{display:flex;align-items:center;gap:.4em}.story-icon{width:1.8em;height:1.8em;object-fit:contain;flex-shrink:0}.book-hero-copy .story-icon{width:1.5em;height:1.5em}@media(max-width:720px){.brand-mark{width:46px;height:40px}}
+
+/* Keep dark ink legible against the book hero. */
+.book-hero-copy .story-icon{background:#f7f3e8;border-radius:50%;padding:.12em;box-shadow:0 0 0 1px #e9dbb755}
